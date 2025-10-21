@@ -1,0 +1,69 @@
+man T*
+ -a
+ -b
+ -T
+ -E T
+ -l
+ --local-file
+ -L T
+ --locale T
+ -D
+ --default
+ -C T
+ --config-file T
+ -M T
+ --manpath T
+ -P T
+ --pager T
+ -r T
+ --prompt T
+ -7
+ --ascii
+ -S T
+ --sections T
+ -a
+ --all
+ -c
+ --catman
+ -d
+ --debug
+ -e T
+ --extension T
+ -f
+ --whatis
+ -h
+ --help
+ -i
+ --ignore-case
+ -I
+ --match-case
+ -k
+ --apropos
+ -m T
+ --systems T
+ -p T
+ --preprocessor T
+ -u
+ --update
+ -t
+ --troff
+ -T
+ -T T
+ --troff-device
+ --troff-device T
+ -Z
+ --ditroff
+ -H
+ -H T
+ --html
+ --html T
+ -E T
+ --encoding T
+ -w
+ --where
+ --location
+ -W
+ --where-cat
+ --location-cat
+ -V
+ --version

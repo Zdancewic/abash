@@ -1,0 +1,25 @@
+echo - out
+log_* - out
+nmap - in
+vcdimager - in?
+transcode - in?
+patch - in
+star - in?
+test - out
+fileutils - in?
+basename - out
+cat - out
+grep - out
+telnet - in
+nc - in
+wget - in
+printf - out
+dirname - out 	-- SPECIAL HANDLING?  (also basename)
+dialog - out
+mail - in
+gzip - in
+
+inter-word expansion (scan-$1.log in check-domain.sh ...) - probably always bad
+"was auto-quoted" propagation (host=$1 in config_services ...)
+
+
